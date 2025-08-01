@@ -1,0 +1,5 @@
+[secrets]
+public_key_path = "public_key.pem"
+
+[cors]
+frontend_url = "http://localhost:12173"

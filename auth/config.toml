@@ -1,0 +1,6 @@
+[secrets]
+secret_password_key = "secret_password_key.key"
+auth_rsa_private_key = "private_key.pem"
+
+[cors]
+frontend = "http://localhost:12173"

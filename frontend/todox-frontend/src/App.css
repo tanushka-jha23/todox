@@ -1,0 +1,83 @@
+.tasklist {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.task-input {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.task-input > input {
+    border-radius: 4px;
+    flex: 0.3 1 100px;
+    height: 37px;
+    margin: 10px 0 10px 0;
+    padding-left: 10px;
+
+    outline: none;
+
+    border: none;
+    border: 1px solid black;
+    border-width: 1px 1px 3px 1px; 
+    border-color: black black black black;
+    color: black;
+    background: white;
+    font-size: 1em;
+}
+
+.task-input > button {
+    padding-left: 10px;
+    border-radius: 5px;
+    height: 38px;
+    width: 38px;
+
+    border: 1px solid black;
+    box-shadow: 2px 3px black;
+    color: black;
+    font-weight: bold;
+    background: white;
+
+    padding-right: 10px;
+    font-family: 'Fira Code', monospace;
+    font-size: 1.3em;
+
+    transition: transform 0.1s ease-in, box-shadow 0.1s ease-in;
+}
+
+.task-input > button:active {
+    box-shadow: 0px 0px blueviolet;
+    transform: translate(2px, 3px);
+}
+
+.heading-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    width: 30%;
+}
+
+.heading-container > button {
+    height: 60px;
+}
+
+#todox-heading {
+    font-family: 'Pixelify Sans', cursive;
+    font-weight: 500;
+    font-size: 2.7em;
+    flex: 1;
+}
+
+.task {
+    font-size: 1.18em;
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}
+
+.task > input {
+    height: 22px;
+    width: 22px;
+} 
